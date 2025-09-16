@@ -1,0 +1,65 @@
+/* Part 1: CSS3 Transitions & Animations */
+.animated-btn {
+  padding: 10px 20px;
+  background: royalblue;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.animated-btn:hover {
+  transform: scale(1.2);
+  background: yellowgreen;
+}
+
+/* Box Animations */
+#box {
+  width: 100px;
+  height: 100px;
+  background: tomato;
+  margin: 20px auto;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  transform: translateX(200px);
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+/* Modal Styling */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex; justify-content: center; align-items: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  animation: fadeIn 0.5s;
+}
+
+.modal.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Keyframe animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
